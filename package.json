@@ -1,0 +1,43 @@
+{
+  "name": "ai-browser-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted browser automation POC",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev:demo": "tsx watch demo-sites/directory-site/server.ts",
+    "dev:variation": "tsx watch demo-sites/form-variation/server.ts",
+    "demo": "tsx demo-sites/directory-site/server.ts",
+    "browser:demo": "tsx src/automation/browser/demo-runner.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "browser:inspect-variation": "tsx src/automation/browser/inspect-variation.ts",
+    "test:field-mapper": "tsx src/automation/ai/test-field-mapper.ts",
+    "test:ai-mapper": "tsx src/automation/ai/test-ai-mapper.ts",
+    "test:form-filler": "tsx src/automation/browser/test-form-filler.ts",
+    "browser:multi-site": "tsx src/automation/browser/multi-site-runner.ts",
+    "dev:multi-step": "tsx watch demo-sites/multi-step-site/server.ts",
+    "browser:multi-step": "tsx src/automation/browser/test-multi-step.ts",
+    "dev:api": "tsx watch src/app.ts",
+    "worker:automation": "tsx src/workers/automation.worker.ts",
+    "dev:captcha": "tsx watch demo-sites/captcha-site/server.ts"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "bullmq": "^6.5.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "ioredis": "^6.0.0",
+    "mongoose": "^9.11.4",
+    "openai": "^7.45.1",
+    "playwright": "^1.64.1",
+    "zod": "^4.6.7"
+  }
+}
