@@ -6,6 +6,7 @@ AI-assisted browser automation for mapping company profile data to website forms
 
 ## Features
 
+
 - Manage a company profile and select built-in or custom target websites.
 - Inspect forms, map fields to profile data, fill them, and verify the results.
 - Queue automation jobs and view their status and history in the dashboard.
