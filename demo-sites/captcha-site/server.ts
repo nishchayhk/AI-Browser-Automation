@@ -110,10 +110,10 @@ app.get("/", (_req: Request, res: Response) => {
           <h2>Business Details</h2>
 
           <label for="business-name">Business Name</label>
-          <input id="business-name" name="businessName" type="text" required>
+          <input id="business-name" name="businessName" type="text" autocomplete="organization" required>
 
           <label for="website">Website</label>
-          <input id="website" name="website" type="url">
+          <input id="website" name="website" type="url" autocomplete="url">
 
           <label for="category">Business Category</label>
           <input id="category" name="category" type="text">
@@ -122,16 +122,16 @@ app.get("/", (_req: Request, res: Response) => {
           <textarea id="description" name="description"></textarea>
 
           <label for="contact-person">Contact Person</label>
-          <input id="contact-person" name="contactName" type="text">
+          <input id="contact-person" name="contactName" type="text" autocomplete="name">
 
           <label for="email">Business Email</label>
-          <input id="email" name="email" type="email">
+          <input id="email" name="email" type="email" autocomplete="email">
 
           <label for="phone">Phone</label>
-          <input id="phone" name="phone" type="tel">
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
 
           <label for="address">Address</label>
-          <textarea id="address" name="address"></textarea>
+          <textarea id="address" name="address" autocomplete="street-address"></textarea>
 
           <button type="submit">Demo Submit (Disabled)</button>
         </form>
