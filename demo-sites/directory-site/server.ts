@@ -6,17 +6,17 @@ const PORT = Number(process.env.DEMO_PORT ?? 4173);
 
 app.use(express.urlencoded({ extended: false, limit: "50kb" }));
 
+const HTML_ENTITIES: Record<string, string> = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;"
+};
+
 function escapeHtml(value: unknown): string {
   return String(value ?? "").replace(/[&<>"']/g, (character) => {
-    const entities: Record<string, string> = {
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    };
-
-    return entities[character];
+    return HTML_ENTITIES[character];
   });
 }
 
